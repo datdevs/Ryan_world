@@ -18,7 +18,7 @@
     "core-js": "^3.18.0",
     "graphql": "^15.5.3",
     "lazysizes": "^5.3.2",
-    "nuxt": "^2.15.8",
+    "nuxt": "^4.4.8",
     "nuxt-jsonld": "^1.5.2",
     "tailwindcss": "^2.2.15"
   },
